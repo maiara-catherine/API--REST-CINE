@@ -1,0 +1,272 @@
+[
+    {
+        "id": 1,
+        "titulo": "El Laberinto del Fauno",
+        "fecha_estreno": "2007-01-04",
+        "director": "Guillermo del Toro",
+        "genero": "Fantaía/Bélico",
+        "duracion": "1h59m",
+        "vista": false
+    },
+    {
+        "id": 2,
+        "titulo": "Fight Club",
+        "fecha_estreno": "1999-10-15",
+        "director": "David Fincher",
+        "genero": "Thriller/Drama",
+        "duracion": "2h19m",
+        "vista": true
+    },
+    {
+        "id": 3,
+        "titulo": "The Secret Life of Walter Mitty",
+        "fecha_estreno": "2013-12-25",
+        "director": "Ben Stiller",
+        "genero": "Aventura/Comedia",
+        "duracion": "1h54m",
+        "vista": true
+    },
+    {
+        "id": 4,
+        "titulo": "Inception",
+        "fecha_estreno": "2010-07-16",
+        "director": "Christopher Nolan",
+        "genero": "Ciencia ficción / Thriller",
+        "duracion": "2h28m",
+        "vista": false
+    },
+    {
+        "id": 5,
+        "titulo": "Openheimer",
+        "fecha_estreno": "2023-07-21",
+        "director": "Christopher Nolan",
+        "genero": "Biografía / Drama",
+        "duracion": "3h00m",
+        "vista": false
+    },
+    {
+        "id": 6,
+        "titulo": "Bird Man",
+        "fecha_estreno": "2014-10-17",
+        "director": "Alejandro González Iñárritu",
+        "genero": "Comedia negra / Drama",
+        "duracion": "1h59m",
+        "vista": false
+    },
+    {
+        "id": 7,
+        "titulo": "Edward Scissorhands",
+        "fecha_estreno": "1990-12-07",
+        "director": "Tim Burton",
+        "genero": "Fantasía / Romance",
+        "duracion": "1h45m",
+        "vista": false
+    },
+    {
+        "id": 8,
+        "titulo": "Poor Things",
+        "fecha_estreno": "2023-12-08",
+        "director": "Yorgos Lanthimos",
+        "genero": "Ciencia ficción / Comedia negra",
+        "duracion": "2h21m",
+        "vista": false
+    },
+    {
+        "id": 9,
+        "titulo": "Adaptation.",
+        "fecha_estreno": "2002-12-06",
+        "director": "Spike Jonze",
+        "genero": "Comedia/Drama",
+        "duracion": "1h55m",
+        "vista": false
+    },
+    {
+        "id": 10,
+        "titulo": "Vivarium",
+        "fecha_estreno": "2020-03-12",
+        "director": "Lorcan Finnegan",
+        "genero": "Ciencia ficción / Thriller",
+        "duracion": "1h37m",
+        "vista": false
+    },
+    {
+        "id": 11,
+        "titulo": "The Prestige",
+        "fecha_estreno": "2006-10-20",
+        "director": "Christopher Nolan",
+        "genero": "Thriller / Drama",
+        "duracion": "2h10m",
+        "vista": false
+    },
+    {
+        "id": 12,
+        "titulo": "Pulp Fiction",
+        "fecha_estreno": "1994-10-14",
+        "director": "Quentin Tarantino",
+        "genero": "Crimen / Drama / Thriller",
+        "duracion": "2h34m",
+        "vista": false
+    },
+    {
+        "id": 13,
+        "titulo": "Meet Joe Black",
+        "fecha_estreno": "1998-11-13",
+        "director": "Martin Brest",
+        "genero": "Drama/Romance",
+        "duracion": "2h58m",
+        "vista": false
+    },
+    {
+        "id": 14,
+        "titulo": "Once Upon a Time in Hollywood",
+        "fecha_estreno": "2019-07-26",
+        "director": "Quentin Tarantino",
+        "genero": "Comedia dramática",
+        "duracion": "2h41m",
+        "vista": false
+    },
+    {
+        "id": 15,
+        "titulo": "The Shining",
+        "fecha_estreno": "1980-05-23",
+        "director": "Stanley Kubrick",
+        "genero": "Terror / Thriller",
+        "duracion": "2h26m",
+        "vista": false
+    },
+    {
+        "id": 16,
+        "titulo": "Monster House",
+        "fecha_estreno": "2006-07-21",
+        "director": "Gil Kenan",
+        "genero": "Animación / Terror / Aventura",
+        "duracion": "1h31m",
+        "vista": false
+    },
+    {
+        "id": 17,
+        "titulo": "Winchester",
+        "fecha_estreno": "2018-02-02",
+        "director": "Michael Spierig y Peter Spierig",
+        "genero": "Terror / Misterio",
+        "duracion": "1h39m",
+        "vista": false
+    },
+    {
+        "id": 18,
+        "titulo": "Candyman",
+        "fecha_estreno": "1992-10-16",
+        "director": "Bernard Rose",
+        "genero": "Terror / Thriller",
+        "duracion": "1h38m",
+        "vista": false
+    },
+    {
+        "id": 19,
+        "titulo": "Terrifier",
+        "fecha_estreno": "2018-03-15",
+        "director": "Damien Leone",
+        "genero": "Terror / Slasher",
+        "duracion": "1h25m",
+        "vista": false
+    },
+    {
+        "id": 20,
+        "titulo": "A Nightmare on Elm Street",
+        "fecha_estreno": "1984-11-09",
+        "director": "Wes Craven",
+        "genero": "Terror / Slasher",
+        "duracion": "1h31m",
+        "vista": false
+    },
+    {
+        "id": 21,
+        "titulo": "Taxi Driver",
+        "fecha_estreno": "1976-02-08",
+        "director": "Martin Scorsese",
+        "genero": "Drama / Crimen",
+        "duracion": "1h54m",
+        "vista": false
+    },
+    {
+        "id": 22,
+        "titulo": "Terminator 2: Judgment Day",
+        "fecha_estreno": "1991-07-03",
+        "director": "James Cameron",
+        "genero": "Ciencia ficción / Acción",
+        "duracion": "2h17m",
+        "vista": false
+    },
+    {
+        "id": 23,
+        "titulo": "Kung Fu Panda",
+        "fecha_estreno": "2008-06-06",
+        "director": "Mark Osborne y John Stevenson",
+        "genero": "Animación / Acción / Comedia",
+        "duracion": "1h32m",
+        "vista": false
+    },
+    {
+        "id": 24,
+        "titulo": "Drive",
+        "fecha_estreno": "2011-09-16",
+        "director": "Nicolas Winding Refn",
+        "genero": "Crimen / Drama / Acción",
+        "duracion": "1h40m",
+        "vista": false
+    },
+    {
+        "id": 25,
+        "titulo": "Twilight",
+        "fecha_estreno": "2008-11-21",
+        "director": "Catherine Hardwicke",
+        "genero": "Fantasía / Romance",
+        "duracion": "2h02m",
+        "vista": false
+    },
+    {
+        "id": 26,
+        "titulo": "A Clockwork Orange",
+        "fecha_estreno": "1971-12-19",
+        "director": "Stanley Kubrick",
+        "genero": "Ciencia ficción / Crimen / Drama",
+        "duracion": "2h16m",
+        "vista": false
+    },
+    {
+        "id": 27,
+        "titulo": "The Amazing Spider-Man",
+        "fecha_estreno": "2012-07-03",
+        "director": "Marc Webb",
+        "genero": "Acción / Aventura / Fantasía",
+        "duracion": "2h16m",
+        "vista": false
+    },
+    {
+        "id": 28,
+        "titulo": "Léon: The Professional",
+        "fecha_estreno": "1994-11-18",
+        "director": "Luc Besson",
+        "genero": "Acción / Crimen / Drama",
+        "duracion": "1h55m",
+        "vista": false
+    },
+    {
+        "id": 29,
+        "titulo": "The Grinch",
+        "fecha_estreno": "2018-11-09",
+        "director": "Scott Mosier y Yarrow Cheney",
+        "genero": "Animación / Comedia / Aventura",
+        "duracion": "1h26m",
+        "vista": false
+    },
+    {
+        "id": 30,
+        "titulo": "Alien",
+        "fecha_estreno": "1979-05-25",
+        "director": "Ridley Scott",
+        "genero": "Ciencia ficción / Terror",
+        "duracion": "1h56m",
+        "vista": false
+    }
+]
